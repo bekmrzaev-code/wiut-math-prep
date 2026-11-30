@@ -1,0 +1,118 @@
+import type { Topic, TopicId } from '../types';
+
+export const TOPICS: Topic[] = [
+  {
+    id: 'algebra',
+    name: 'Algebraik ifodalar',
+    en: 'Expanding, factorising, completing the square',
+    weight: 3,
+    sampleCount: 5,
+  },
+  {
+    id: 'rational',
+    name: 'Kasr-ratsional ifodalar',
+    en: 'Algebraic fractions & rational equations',
+    weight: 2,
+    sampleCount: 3,
+  },
+  {
+    id: 'equations',
+    name: 'Chiziqli va kvadrat tenglamalar',
+    en: 'Linear & quadratic equations',
+    weight: 3,
+    sampleCount: 4,
+  },
+  {
+    id: 'radicals',
+    name: 'Ildizlar va darajalar',
+    en: 'Surds, indices, rationalising',
+    weight: 2,
+    sampleCount: 3,
+  },
+  {
+    id: 'absineq',
+    name: 'Modul va tengsizliklar',
+    en: 'Absolute value & inequalities',
+    weight: 2,
+    sampleCount: 3,
+  },
+  {
+    id: 'systems',
+    name: 'Tenglamalar sistemasi',
+    en: 'Simultaneous equations',
+    weight: 2,
+    sampleCount: 2,
+  },
+  {
+    id: 'lines',
+    name: "To'g'ri chiziq va koordinatalar",
+    en: 'Coordinate geometry of lines',
+    weight: 3,
+    sampleCount: 4,
+  },
+  {
+    id: 'functions',
+    name: 'Funksiyalar va grafiklar',
+    en: 'Functions, graphs, composition',
+    weight: 2,
+    sampleCount: 2,
+  },
+  {
+    id: 'explog',
+    name: "Ko'rsatkichli va logarifmik",
+    en: 'Exponential & logarithmic equations',
+    weight: 2,
+    sampleCount: 3,
+  },
+  {
+    id: 'sequences',
+    name: 'Progressiyalar',
+    en: 'Arithmetic & geometric sequences',
+    weight: 1,
+    sampleCount: 1,
+  },
+  {
+    id: 'trig',
+    name: 'Trigonometriya',
+    en: 'Trig ratios, identities, equations',
+    weight: 2,
+    sampleCount: 3,
+  },
+  {
+    id: 'angles',
+    name: "Burchaklar, uchburchak, ko'pburchak",
+    en: 'Angles, triangles & polygons',
+    weight: 3,
+    sampleCount: 4,
+  },
+  {
+    id: 'measure',
+    name: 'Yuza, aylana, Pifagor',
+    en: 'Pythagoras, circles, area, similarity',
+    weight: 3,
+    sampleCount: 7,
+  },
+  {
+    id: 'word',
+    name: 'Matnli masalalar',
+    en: 'Word problems & modelling',
+    weight: 3,
+    sampleCount: 5,
+  },
+  {
+    id: 'stats',
+    name: 'Statistika va ehtimollik',
+    en: 'Statistics & probability',
+    weight: 1,
+    sampleCount: 1,
+  },
+  {
+    id: 'calculus',
+    name: 'Hosila va optimizatsiya',
+    en: 'Differentiation & optimisation',
+    weight: 1,
+    sampleCount: 1,
+  },
+];
+
+export const TOPIC_MAP: Record<TopicId, Topic> = Object.fromEntries(TOPICS.map((t) => [t.id, t])) as Record<TopicId, Topic>;
